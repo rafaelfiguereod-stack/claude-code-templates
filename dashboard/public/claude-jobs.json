@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T09:53:34.416068+00:00",
-  "totalJobs": 121,
+  "lastUpdated": "2026-12-23T09:38:51.713968+00:00",
+  "totalJobs": 100,
   "sources": [
     "Anthropic",
     "HackerNews",
@@ -8,6 +8,44 @@
     "WeWorkRemotely"
   ],
   "jobs": [
+    {
+      "id": "rok-remote-incident-and-security-operations-lead-xsolla-1139389",
+      "company": "Xsolla",
+      "position": "Incident and Security Operations Lead",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "About You: We are looking for an Incident and Security Operations Lead who is operationally driven, collaborative, analytical, and a strong communicator to join our Global Technical Operations (GTO) team. The best candidate will thrive in a fast-paced, highly collaborative and dynamic setting. They...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+      "postedAt": "2026-12-22T00:20:06+00:00",
+      "tags": [
+        "GCP",
+        "Kubernetes",
+        "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-gtm-data-lead-clickhouse-1139375",
+      "company": "ClickHouse",
+      "position": "GTM Data Lead",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
+      "postedAt": "2026-12-21T20:20:07+00:00",
+      "tags": [
+        "Python",
+        "AWS",
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "anth-5468890008",
       "company": "Anthropic",
@@ -36,7 +74,7 @@
       "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
       "remote": false,
       "salary": "",
-      "description": "Scientists and engineers at the US Department of Energy (DOE) and its national laboratories work on some of the hardest problems in the world, from fusion energy and advanced reactors to new materials and quantum computing. As an Applied AI Architect on our Public Sector team, you will help them...",
+      "description": "Scientists and engineers at the US national laboratories work on some of the hardest problems in the world, from fusion energy and advanced reactors to new materials and quantum computing. As an Applied AI Architect on our Public Sector team, you will help them use Claude to push the scientific...",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
       "source": "Anthropic",
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
@@ -191,53 +229,6 @@
         "Copilot",
         "Angular"
       ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "company": "Tilt",
-      "position": "Senior Manager, AI-Enabled Operations",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "postedAt": "2026-12-18T05:00:07+00:00",
-      "tags": [],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
-      "company": "Bounteous",
-      "position": "Senior Manager of NBX Decisioning Strategy",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide,...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-manager-of-nbx-decisioning-strategy-bounteous-1139124",
-      "postedAt": "2026-12-18T01:40:07+00:00",
-      "tags": [
-        "Copilot"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "rok-remote-it-procurement-specialist-xsolla-1139122",
-      "company": "Xsolla",
-      "position": "IT Procurement Specialist",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the...",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
-      "source": "RemoteOK",
-      "sourceUrl": "https://remoteok.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
-      "postedAt": "2026-12-18T01:00:16+00:00",
-      "tags": [],
       "companyIcon": ""
     },
     {
@@ -436,30 +427,6 @@
         "Redis"
       ],
       "companyIcon": ""
-    },
-    {
-      "id": "anth-5505465008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Multi-Agent Systems",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic's Infrastructure organization builds and operates the systems that train, serve, and secure our AI models. We are building a multi-agent swarm: an agent harness in which teams of Claude agents plan work, coordinate with each other, and carry out real infrastructure tasks from start to...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
-      "postedAt": "2026-12-08T14:11:28-05:00",
-      "tags": [
-        "TypeScript",
-        "Python",
-        "Rust",
-        "AWS",
-        "Kubernetes",
-        "Claude Code",
-        "Rails",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
       "id": "anth-5447795008",
@@ -724,6 +691,30 @@
       "companyIcon": ""
     },
     {
+      "id": "wwr-beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "company": "BeyondTrust",
+      "position": "Software Development Engineer",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "description": "Headquarters: Remote United Kingdom BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth,...",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "postedAt": "2026-11-25T06:01:16+00:00",
+      "tags": [
+        "TypeScript",
+        "Rust",
+        "AWS",
+        "Azure",
+        "Claude Code",
+        "Copilot",
+        "Java",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "wwr-maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "company": "Maven Clinic",
       "position": "Manager, Payments & Reconciliation",
@@ -736,86 +727,6 @@
       "sourceUrl": "https://weworkremotely.com/remote-jobs/maven-clinic-manager-payments-reconciliation?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "postedAt": "2026-11-23T18:31:47+00:00",
       "tags": [],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Affirm",
-      "position": "Analytics Lead, Full Stack",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$145,000 - $205,000",
-      "description": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. We are seeking a highly motivated and analytical individual to join our Growth Analytics...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-23T06:02:30+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "Go",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-affirm-analytics-lead-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Affirm",
-      "position": "Analytics Lead, Full Stack",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "description": "Headquarters: Remote UK At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. We are seeking a highly motivated and analytical individual to join our Growth Analytics...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/affirm-analytics-lead-full-stack?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-23T06:02:20+00:00",
-      "tags": [
-        "Python",
-        "Rust",
-        "Go",
-        "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Oddball",
-      "position": "Senior Integration Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$125,000 – $155,000",
-      "description": "Headquarters: URL: https://www.oddball.io Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/oddball-senior-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-22T17:00:40+00:00",
-      "tags": [
-        "AWS",
-        "Claude Code",
-        "Copilot",
-        "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "wwr-oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "company": "Oddball",
-      "position": "Integration Engineer",
-      "location": "Remote",
-      "remote": true,
-      "salary": "$100,000 – $130,000",
-      "description": "Headquarters: URL: https://www.oddball.io Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and...",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/oddball-integration-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "postedAt": "2026-11-22T17:00:36+00:00",
-      "tags": [
-        "AWS",
-        "Claude Code",
-        "Copilot",
-        "Java"
-      ],
       "companyIcon": ""
     },
     {
@@ -1346,68 +1257,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5456453008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Memory & Search",
-      "location": "New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United Stat",
-      "remote": true,
-      "salary": "",
-      "description": "Anthropic is looking for Software Engineers to join the Memory & Search team. We own how Claude remembers you and how it finds what it needs, across Claude.ai, Cowork and Claude Code. That spans the user-facing experience (what Claude remembers, how people see and edit it, how search surfaces the...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008",
-      "postedAt": "2026-10-19T01:09:10-04:00",
-      "tags": [
-        "TypeScript",
-        "Python",
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5454673008",
-      "company": "Anthropic",
-      "position": "Applied AI Engineer, Startups (Physical AI)",
-      "location": "San Francisco, CA",
-      "remote": false,
-      "salary": "",
-      "description": "As an Applied AI Engineer on the Startups team at Anthropic, you will be a trusted technical advisor to the top AI-native startups building in the physical world, across robotics, semiconductors, aerospace, manufacturing, and civil infrastructure, as they grow from early product to scale. Some of...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
-      "postedAt": "2026-10-15T18:50:02-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5453550008",
-      "company": "Anthropic",
-      "position": "Technical Program Manager, SOX Compliance",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic is growing fast, and our SOX program needs to keep up. Many of the controls that matter for financial reporting run on engineering systems: who can access production and financial systems, how code changes are reviewed and deployed, and how usage is metered and billed. We’re hiring a...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5453550008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5453550008",
-      "postedAt": "2026-10-15T17:30:30-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "hn-50104234",
       "company": "Treat Health",
       "position": "Software Engineer",
@@ -1786,27 +1635,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5421566008",
-      "company": "Anthropic",
-      "position": "Technical Architect ",
-      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-      "remote": false,
-      "salary": "",
-      "description": "Claude Code is changing how engineering organizations build software, and most of them need someone to show them how. That's you. Technical Architects help customers get real work done with Claude Code, Claude Tag (Claude Code as an agent in Slack), and the enterprise admin controls that decide...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5421566008",
-      "postedAt": "2026-09-11T19:40:53-04:00",
-      "tags": [
-        "Rust",
-        "Go",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5415529008",
       "company": "Anthropic",
       "position": "Head of Technical Training",
@@ -1820,29 +1648,6 @@
       "postedAt": "2026-09-04T12:11:40-04:00",
       "tags": [
         "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5390966008",
-      "company": "Anthropic",
-      "position": "Staff Software Engineer, GTM AI Engineering ",
-      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",
-      "remote": true,
-      "salary": "",
-      "description": "As a Staff Software Engineer on the GTM AI Engineering (Claudification) team, you will build the agents and AI systems that run Anthropic's own go-to-market work. Our sellers already work alongside agents every day. You will take things to the next step and build agents that run complete autonomous...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390966008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5390966008",
-      "postedAt": "2026-08-25T18:59:04-04:00",
-      "tags": [
-        "TypeScript",
-        "Python",
-        "Rust",
-        "Go",
         "AWS",
         "Claude Code",
         "Anthropic"
@@ -1864,28 +1669,6 @@
       "tags": [
         "Rust",
         "Go",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5398227008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Auth & Identity",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "The Auth & Identity team builds the authentication, authorization, and identity platform that underpins every Anthropic product: the API, Claude Code, Claude.ai, and our Enterprise offerings. Every login, API key, OAuth token, access decision, and organization record flows through the systems we...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5398227008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5398227008",
-      "postedAt": "2026-08-21T12:17:20-04:00",
-      "tags": [
-        "TypeScript",
-        "Python",
-        "Rust",
         "AWS",
         "Claude Code",
         "Anthropic"
@@ -1956,28 +1739,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5394948008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Platform Connectivity",
-      "location": "London, UK; San Francisco, CA",
-      "remote": false,
-      "salary": "",
-      "description": "Our mission on the Connectivity team is to make Claude the most connected AI. As agents take on more real-world work, we're taking a leading role in defining how they get access to external systems — safely, with the right permissions, and in ways enterprises can trust. We ship standards and...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5394948008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5394948008",
-      "postedAt": "2026-08-18T21:02:33-04:00",
-      "tags": [
-        "TypeScript",
-        "Python",
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-4986159008",
       "company": "Anthropic",
       "position": "AI Outcomes Manager, GSI",
@@ -2018,28 +1779,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5379140008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Safeguards Data ",
-      "location": "New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "Claude serves millions of individual users alongside enterprise clients. Safeguards Engineering develops the foundational infrastructure that ensures its safe use: robust access controls, active abuse detection, real-time probes and classifiers within the inference pipeline, offline monitoring for...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5379140008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5379140008",
-      "postedAt": "2026-08-14T19:01:15-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "GCP",
-        "Azure",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5383596008",
       "company": "Anthropic",
       "position": "Developer Relations",
@@ -2052,30 +1791,6 @@
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5383596008",
       "postedAt": "2026-08-10T15:57:04-04:00",
       "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5383610008",
-      "company": "Anthropic",
-      "position": "Staff Software Engineer, Claude Code",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "remote": false,
-      "salary": "",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5383610008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5383610008",
-      "postedAt": "2026-08-07T17:48:56-04:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Python",
         "Rust",
         "AWS",
         "Claude Code",
@@ -2146,49 +1861,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5251609008",
-      "company": "Anthropic",
-      "position": "Technical Program Manager, Apps Platform",
-      "location": "San Francisco, CA | Seattle, WA",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic is investing in shared platform capabilities that power Claude across our consumer and developer products: the common foundation that Claude, Cowork, Claude Code, and future surfaces are built on. We're hiring a Technical Program Manager to be the connective tissue for this effort,...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5251609008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5251609008",
-      "postedAt": "2026-06-09T04:24:59-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5228463008",
-      "company": "Anthropic",
-      "position": "Support Engineer",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "remote": false,
-      "salary": "",
-      "description": "We are hiring Support Engineers to serve as the named, dedicated Product Support point of contact for Anthropic's most strategic enterprise customers. As a Support Engineer, you'll be providing high-touch, deeply contextual support to a defined book of accounts — embedded in your customers' shared...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5228463008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5228463008",
-      "postedAt": "2026-05-22T18:19:40-04:00",
-      "tags": [
-        "JavaScript",
-        "Python",
-        "Rust",
-        "AWS",
-        "GCP",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5192805008",
       "company": "Anthropic",
       "position": "Applied AI Architect, Commercial",
@@ -2233,50 +1905,6 @@
       "companyIcon": "https://www.anthropic.com/favicon.ico"
     },
     {
-      "id": "anth-5174747008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Full-stack",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic’s Product Engineering org is looking for experienced engineers with strong full-stack fundamentals to join one of teams owning our current or emergent products. You'll be a technical leader who thinks holistically about the consumer and/or enterprise end user experience - be that via...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5174747008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5174747008",
-      "postedAt": "2026-04-08T14:57:51-04:00",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Rails",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5174755008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Backend",
-      "location": "San Francisco, CA | New York City, NY",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic is looking for experienced, product-minded engineers to own the backend systems that power user experiences across our API, Claude Code, and Claude.ai. You'll independently scope complex, multi-month projects through ambiguous problem spaces and lead peers through technical and product...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5174755008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5174755008",
-      "postedAt": "2026-04-08T14:57:22-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Rails",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
       "id": "anth-5068570008",
       "company": "Anthropic",
       "position": "AI Outcomes Manager, Industries",
@@ -2312,27 +1940,6 @@
         "Rust",
         "AWS",
         "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5146298008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Billing Platform",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "remote": false,
-      "salary": "",
-      "description": "Anthropic exists to ensure the world safely navigates the transition through transformative AI. That work is funded by commercial revenue — and every dollar of it runs through Billing Platform. We build and operate the infrastructure that turns product usage into revenue across everything Anthropic...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5146298008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5146298008",
-      "postedAt": "2026-03-10T13:14:01-04:00",
-      "tags": [
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Rails",
         "Anthropic"
       ],
       "companyIcon": "https://www.anthropic.com/favicon.ico"
@@ -2418,51 +2025,6 @@
       "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5082455008",
       "postedAt": "2026-01-23T17:55:09-05:00",
       "tags": [
-        "Rust",
-        "Go",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5074908008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Safeguards Infrastructure ",
-      "location": "London, UK",
-      "remote": false,
-      "salary": "",
-      "description": "We are looking for software engineers to help build the foundational pieces for safety, oversight and intervention mechanisms of our AI systems. As a software engineer on the Safeguards team, you will work to monitor models, prevent misuse, and ensure user well-being. This role will focus on...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5074908008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5074908008",
-      "postedAt": "2026-01-21T12:42:00-05:00",
-      "tags": [
-        "TypeScript",
-        "Python",
-        "Rust",
-        "AWS",
-        "Claude Code",
-        "Anthropic"
-      ],
-      "companyIcon": "https://www.anthropic.com/favicon.ico"
-    },
-    {
-      "id": "anth-5063007008",
-      "company": "Anthropic",
-      "position": "Staff+ Software Engineer, Cybersecurity Products",
-      "location": "San Francisco, CA",
-      "remote": false,
-      "salary": "",
-      "description": "We're looking for a Software Engineer to join the team building Claude Security. In this role, you'll take new security capabilities in frontier models and turn them into products that customers can rely on, working across the full stack from early prototype through production. This role sits close...",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5063007008",
-      "source": "Anthropic",
-      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5063007008",
-      "postedAt": "2026-01-09T17:55:51-05:00",
-      "tags": [
-        "TypeScript",
-        "Python",
         "Rust",
         "Go",
         "AWS",
